@@ -78,7 +78,7 @@ A: Only if Markdown is enabled — and only when those comments are rendered. It
 
 ## Roadmap
 
-- [ ] Add support for blockquotes (`>`)
+- [x] Add support for blockquotes (`>`)
 - [ ] Toggle for displaying Markdown helper hint
 - [ ] Extendable filters/hooks for developers
 
